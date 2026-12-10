@@ -1,5 +1,8 @@
 # FORM-21012: Generalized Branciari Metrics — Resolution of Open Problem 5 and Open Problem 6 (Part 1)
 
+[![unsolved-science PR #4879](https://img.shields.io/badge/unsolved--science-PR%20%234879-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4879)
+[![Lean 4 v4.36.0](https://img.shields.io/badge/Lean%204-v4.36.0%20(Init--only)-brightgreen)](GeneralizedBranciariMetrics.lean)
+
 This directory contains a complete, machine-checked resolution of **Open Problem 5** and **Open Problem 6 (Part 1)** from:
 
 > A. Kostić, *Generalized Branciari Metrics: Fixed Point Results and Open Problems*,
