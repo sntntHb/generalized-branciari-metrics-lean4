@@ -3,6 +3,7 @@
 [![unsolved-science PR #4879](https://img.shields.io/badge/unsolved--science-PR%20%234879-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4879)
 [![Lean 4 v4.36.0](https://img.shields.io/badge/Lean%204-v4.36.0%20(Init--only)-brightgreen)](GeneralizedBranciariMetrics.lean)
 [![Verify Lean 4](https://github.com/sntntHb/generalized-branciari-metrics-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/generalized-branciari-metrics-lean4/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25075980.svg)](https://doi.org/10.5281/zenodo.25075980)
 
 This directory contains a complete, machine-checked resolution of **Open Problem 5** and **Open Problem 6 (Part 1)** from:
 
