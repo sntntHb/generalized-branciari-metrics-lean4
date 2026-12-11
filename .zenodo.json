@@ -1,0 +1,16 @@
+{
+  "title": "FORM-21012: Generalized Branciari Metrics — Resolution of Open Problem 5 and Open Problem 6 (Part 1)",
+  "description": "Lean 4 (v4.36.0) resolution of Kostic (EJPAM 2025) Open Problems 5 & 6(1): Banach/Kannan sharp threshold q < 1/nu and non-metrizability of 3-g.B.m.s.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "FORM-21012: Generalized Branciari Metrics — Resolution of Open Problem 5 and Open Problem 6 (Part 1)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/generalized-branciari-metrics-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"
